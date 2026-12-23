@@ -1960,6 +1960,12 @@ function buildDynamic(){
 }
 
 /* ---------- صفحة المشروع ---------- */
+/* نسبة المقاس الأقرب (٤:٥، ١:١، ٣:٤…) بدل الأبعاد بالبكسل */
+function ratio(p){
+  const r = p.w/p.h, opts = [[1,1],[4,5],[3,4],[2,3],[9,16]];
+  const best = opts.reduce((a,b)=>Math.abs(b[0]/b[1]-r) < Math.abs(a[0]/a[1]-r) ? b : a);
+  return num(best[0])+':'+num(best[1]);
+}
 function renderProject(id){
   const i = PROJECTS.findIndex(p=>p.id===id);
   if(i<0){ location.hash='#/work'; return false; }
@@ -1968,7 +1974,7 @@ function renderProject(id){
   $('#prjNum').textContent = fmt('prj_of',{i:i+1,n:PROJECTS.length});
   $('#prjTitle').textContent = p.n;
   const [ty,sec] = splitCat(p);
-  $('#prjCat').innerHTML = [[t('prj_type'),ty],[t('prj_sector'),sec],[t('prj_year'),num(p.yr)],[t('prj_count'),num(p.cnt)],[t('prj_size'),`<span dir="ltr">${num(p.w)}×${num(p.h)}</span>`]]
+  $('#prjCat').innerHTML = [[t('prj_type'),ty],[t('prj_sector'),sec],[t('prj_year'),num(p.yr)],[t('prj_count'),num(p.cnt)],[t('prj_size'),`<span dir="ltr">${ratio(p)}</span>`]]
     .filter(f=>f[1]).map(f=>`<div class="pf"><dt>${f[0]}</dt><dd>${f[1]===sec||f[1]===ty?esc(f[1]):f[1]}</dd></div>`).join('');
   $('#prjAskT').textContent = t('prj_ask');
   const ask = $('#prjAskBtn');
