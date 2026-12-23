@@ -28,6 +28,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Karam Haraz","jobTitle":"Senior Graphic Designer","email":"karammh112@gmail.com","address":{"@type":"PostalAddress","addressCountry":"EG"},"knowsLanguage":["ar","en"],"sameAs":["https://www.behance.net/karamharaaz","https://www.linkedin.com/in/karamharaaz"]}
 </script>
+<script>document.documentElement.classList.add('js')</script>
 <style>
 /* ══════════════ الخطوط — خطوط براند كرم ══════════════ */
 @font-face{font-family:"Space Grotesk";font-style:normal;font-weight:300 700;font-display:swap;
@@ -141,18 +142,14 @@ html[dir="rtl"] .arr svg{transform:scaleX(-1)}
    وشريط البراندات، والخدمات، وشبكة المشاريع المختارة، والباقات. */
 .hero{position:relative;min-height:var(--vh);display:flex;align-items:center;padding-top:calc(var(--navh) + 36px);padding-bottom:48px;overflow:hidden}
 .hero-glow{position:absolute;inset:0;pointer-events:none;
-  background:radial-gradient(55% 60% at 76% 42%,rgba(255,90,31,.17),transparent 70%),radial-gradient(40% 45% at 6% 96%,rgba(46,169,224,.09),transparent 70%)}
-.hero-glow::after{content:"";position:absolute;inset:0;
-  background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;
-  -webkit-mask-image:radial-gradient(70% 70% at 70% 40%,#000,transparent 75%);mask-image:radial-gradient(70% 70% at 70% 40%,#000,transparent 75%);opacity:.55}
+  background:radial-gradient(48% 55% at 74% 44%,rgba(255,90,31,.10),transparent 72%)}
 .hero-in{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(36px,5vw,84px);align-items:center;width:100%}
 .hero-h{font-size:clamp(44px,5.4vw,86px);font-weight:500;line-height:1;letter-spacing:-.04em;margin-top:22px;text-wrap:balance}
 .hero-h em{font-style:normal;color:var(--accent)}
 html[lang="ar"] .hero-h{font-size:clamp(40px,4.8vw,74px);font-weight:600;line-height:1.28;letter-spacing:0}
 .hero .lead{margin-top:24px;max-width:50ch}
-.hb-status{display:inline-flex;align-items:center;gap:10px;font-size:13.5px;color:var(--ink2);padding:7px 14px 7px 12px;border-radius:999px;border:1px solid var(--line2);background:rgba(243,242,239,.03)}
-.hb-status i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 0 rgba(61,220,132,.5);animation:ping 2.4s ease-out infinite}
-@keyframes ping{to{box-shadow:0 0 0 9px rgba(61,220,132,0)}}
+.hb-status{display:inline-flex;align-items:center;gap:10px;font-size:13.5px;color:var(--ink2);letter-spacing:.01em}
+.hb-status i{width:7px;height:7px;border-radius:50%;background:var(--accent)}
 .hb-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .hero .ab-stats{margin-top:46px;padding-top:28px;border-top:1px solid var(--line)}
 
@@ -169,16 +166,7 @@ html[lang="ar"] .hero-h{font-size:clamp(40px,4.8vw,74px);font-weight:600;line-he
 .hv-card.c1{inset-inline-start:-2%;top:16%;rotate:-7deg}
 .hv-card.c2{inset-inline-end:-3%;bottom:7%;rotate:6deg;animation-duration:8.4s;animation-delay:-2s}
 .hv-card.c3{inset-inline-end:2%;top:0;width:25%;z-index:1;rotate:8deg;animation-duration:6.4s;animation-delay:-4s;filter:brightness(.75)}
-@keyframes bob{from{translate:0 0}to{translate:0 -14px}}
-.hv-chip{position:absolute;z-index:4;display:flex;align-items:center;gap:12px;padding:10px 18px 10px 10px;border-radius:999px;font-size:13px;line-height:1.35;
-  background:rgba(22,22,27,.84);border:1px solid var(--line2);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 20px 40px -14px rgba(0,0,0,.7)}
-.hv-chip b{display:block;font-size:14px;font-weight:600;color:var(--ink)}
-.hv-chip span{color:var(--ink3)}
-.hv-chip .ic{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font-family:var(--f-lat);font-weight:700;font-size:14px;flex-shrink:0}
-.hv-chip.k1{inset-inline-start:2%;bottom:3%}
-.hv-chip.k2{inset-inline-end:-4%;top:40%}
-.hv-chip.k2 .ic{background:rgba(61,220,132,.16);color:#3ddc84}
-.hv-chip.k2 .ic svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2.4}
+@keyframes bob{from{translate:0 0}to{translate:0 -6px}}
 .hero-txt > *{animation:rise 1.2s var(--ease) both}
 .hero-txt > *:nth-child(2){animation-delay:.08s}.hero-txt > *:nth-child(3){animation-delay:.16s}
 .hero-txt > *:nth-child(4){animation-delay:.24s}.hero-txt > *:nth-child(5){animation-delay:.32s}
@@ -227,23 +215,18 @@ html[lang="ar"] .ab-stat b{font-family:var(--f-ar)}
 .tk-track a:hover{color:var(--ink);-webkit-text-stroke-color:var(--ink)}
 .tk-track i{color:var(--accent);font-style:normal;font-size:clamp(16px,1.6vw,22px)}
 
-/* الخدمات */
-.srv{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
-.srv-c{position:relative;display:flex;flex-direction:column;border-radius:22px;overflow:hidden;background:var(--bg2);border:1px solid var(--line);padding:26px 22px 26px;
-  transition:border-color .3s ease,transform .45s var(--ease),background-color .3s ease}
-.srv-c::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .4s ease;
-  background:radial-gradient(80% 60% at 20% 0%,rgba(255,90,31,.14),transparent 70%)}
-.srv-c:hover{border-color:rgba(255,90,31,.4);transform:translateY(-4px)}
-.srv-c:hover::before{opacity:1}
-.srv-top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:42px}
-.srv-ic{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;color:var(--accent);
-  background:rgba(255,90,31,.1);border:1px solid rgba(255,90,31,.28);transition:background-color .3s ease,color .3s ease,transform .45s var(--ease)}
-.srv-ic svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
-.srv-c:hover .srv-ic{background:var(--accent);color:#fff;transform:rotate(-6deg) scale(1.05)}
-.srv-b{}
-.srv-n{font-family:var(--f-lat);font-size:13px;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
-.srv-t{font-size:19px;font-weight:500;letter-spacing:-.01em;margin:0 0 8px;line-height:1.3}
-.srv-d{font-size:14px;color:var(--ink2);line-height:1.65;text-wrap:pretty}
+/* الخدمات: قايمة تحريرية — رقم، اسم كبير، سطر واحد */
+.srv{border-top:1px solid var(--line2)}
+.srv-r{position:relative;display:grid;grid-template-columns:64px minmax(0,1fr) minmax(0,1.25fr) 28px;align-items:baseline;gap:12px clamp(20px,3vw,48px);
+  padding:clamp(24px,2.6vw,34px) 0;border-bottom:1px solid var(--line);transition:padding-inline .5s var(--ease)}
+.srv-n{font-family:var(--f-lat);font-size:13px;font-weight:600;color:var(--ink3);font-variant-numeric:tabular-nums;transition:color .3s ease}
+.srv-t{font-size:clamp(22px,2.3vw,34px);font-weight:500;letter-spacing:-.02em;line-height:1.2}
+html[lang="ar"] .srv-t{letter-spacing:0;font-weight:600}
+.srv-d{font-size:15.5px;color:var(--ink2);line-height:1.7;max-width:46ch;text-wrap:pretty}
+.srv-ic{justify-self:end;align-self:center;color:var(--ink3);transition:color .3s ease,transform .5s var(--ease)}
+.srv-ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.srv-r:hover{padding-inline-start:14px}
+.srv-r:hover .srv-n,.srv-r:hover .srv-ic{color:var(--accent)}
 
 /* المشاريع المختارة: الغلاف كامل بمقاسه الحقيقي من غير قص، والتصميم التاني بيظهر مع الماوس */
 .bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(34px,4vw,56px) clamp(16px,2vw,28px);align-items:start}
@@ -269,13 +252,10 @@ html[dir="rtl"] .bn-name{text-align:right}
 .pay-all{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:26px;font-size:14.5px;color:var(--ink2)}
 .pay-all svg{width:17px;height:17px;fill:none;stroke:#3ddc84;stroke-width:2.4;flex-shrink:0}
 .pack.mini{padding:28px 26px}
-.pack.mini .pack-price{margin-bottom:20px}
-.pack.mini .pack-order{margin-top:auto}
 
 /* صورة صغيرة في الـCTA */
 .cta-av{position:relative;width:96px;height:96px;margin:0 auto 30px}
-.cta-av img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 20%;box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--accent)}
-.cta-av i{position:absolute;bottom:4px;inset-inline-end:4px;width:16px;height:16px;border-radius:50%;background:#3ddc84;border:3px solid var(--bg)}
+.cta-av img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 20%;box-shadow:0 0 0 1px var(--line2)}
 
 
 /* ═════ زرار واتساب الثابت ═════ */
@@ -286,8 +266,6 @@ html[dir="rtl"] .bn-name{text-align:right}
 .wa-float.show{opacity:1;translate:0 0;scale:1;pointer-events:auto}
 .wa-float:hover{scale:1.06}
 .wa-float svg{width:28px;height:28px;fill:currentColor}
-.wa-float::after{content:"";position:absolute;inset:0;border-radius:50%;box-shadow:0 0 0 0 rgba(37,211,102,.5);animation:waPing 2.6s ease-out infinite}
-@keyframes waPing{to{box-shadow:0 0 0 14px rgba(37,211,102,0)}}
 body.lb-on .wa-float{display:none}
 
 /* ═════ فلتر صفحة الأعمال ═════ */
@@ -302,15 +280,6 @@ body.lb-on .wa-float{display:none}
 .wk.pop{animation:pop .6s var(--ease) both}
 @keyframes pop{from{opacity:0;translate:0 16px}}
 
-/* ═════ العملة ═════ */
-.cur-pick{display:inline-flex;align-items:center;gap:10px;font-size:13.5px;color:var(--ink3);margin-top:22px}
-.cur-pick select{appearance:none;cursor:pointer;min-height:40px;padding:0 34px 0 14px;border-radius:999px;border:1px solid var(--line2);background:var(--bg2);color:var(--ink);font-size:13.5px;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23f3f2ef' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
-  background-repeat:no-repeat;background-size:14px;background-position:right 12px center}
-html[dir="rtl"] .cur-pick select{padding:0 14px 0 34px;background-position:left 12px center}
-.cur-pick select option{background:var(--bg2)}
-.pack-price b{font-weight:600}
-.pack-usd{display:block;font-size:12.5px;color:var(--ink3);font-weight:400;margin-top:2px}
 
 /* ═════ آراء العملاء ═════ */
 .rvw{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -410,7 +379,14 @@ html[dir="rtl"] .wk-name{text-align:right}
 .prj-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-top:18px}
 .prj-title{font-family:var(--f-lat);font-weight:600;font-size:clamp(48px,8vw,120px);line-height:.95;letter-spacing:-.04em;direction:ltr;text-align:start}
 html[dir="rtl"] .prj-title{text-align:right}
-.prj-meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.prj-facts{display:flex;flex-wrap:wrap;gap:16px clamp(26px,3.4vw,48px);margin-top:30px}
+.pf dt{font-size:12.5px;color:var(--ink3);margin-bottom:4px}
+.pf dd{font-size:15px;font-weight:500;color:var(--ink)}
+.pf:first-child dd{color:var(--pjc,var(--accent))}
+.prj-ask{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px;margin-top:clamp(44px,5vw,72px);padding:clamp(24px,3vw,38px);border-radius:24px;background:var(--bg2);border:1px solid var(--line)}
+.prj-ask p{font-size:clamp(20px,2vw,28px);font-weight:500;letter-spacing:-.015em;line-height:1.35;max-width:28ch}
+html[lang="ar"] .prj-ask p{letter-spacing:0;font-weight:600}
+.prj-ask .btn svg{fill:currentColor}
 .chip{font-size:13px;padding:6px 14px;border-radius:999px;border:1px solid var(--line2);color:var(--ink2)}
 .chip.c{border-color:color-mix(in srgb,var(--pjc) 55%,transparent);color:var(--ink)}
 .be-btn{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:0 22px;border-radius:999px;border:1px solid var(--line2);font-weight:600;font-size:14px;transition:background-color .25s ease,border-color .25s ease,color .25s ease}
@@ -435,29 +411,33 @@ html[dir="rtl"] .prj-next .nx{text-align:right}
 
 /* ============ الباقات ============ */
 .pack-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px);align-items:stretch}
-.pack{position:relative;padding:32px 28px;border-radius:24px;display:flex;flex-direction:column;background:var(--bg2);border:1px solid var(--line);transition:border-color .3s ease,transform .4s var(--ease)}
+.pack{position:relative;padding:30px 28px;border-radius:24px;display:flex;flex-direction:column;background:var(--bg2);border:1px solid var(--line);transition:border-color .3s ease,transform .4s var(--ease)}
 .pack:hover{border-color:var(--line2);transform:translateY(-3px)}
-.pack.gold{border-color:rgba(231,194,116,.45);background:linear-gradient(180deg,rgba(231,194,116,.07),rgba(231,194,116,0) 45%),var(--bg2)}
-.pack-flag{position:absolute;top:-13px;inset-inline-start:24px;font-size:12px;font-weight:600;padding:5px 13px;border-radius:999px;background:var(--accent);color:#fff}
-.pack-flag.goldf{background:var(--gold);color:#241a06}
-.tier-bronze{--tc:#d6a27a}.tier-silver{--tc:#c6d0de}.tier-gold{--tc:var(--gold)}
-.pack-name{font-size:18px;font-weight:600;color:var(--tc)}
-.pack-count{font-family:var(--f-lat);font-weight:500;font-size:clamp(56px,5vw,76px);line-height:1;letter-spacing:-.04em;margin-top:16px;font-variant-numeric:tabular-nums}
-html[lang="ar"] .pack-count{font-family:var(--f-ar)}
-.pack-count small{font-family:var(--f);font-size:14px;font-weight:400;letter-spacing:0;color:var(--ink3);margin-inline-start:8px}
-.pack-price{font-size:17px;font-weight:600;margin:8px 0 24px}
-.pack-price span{color:var(--ink3);font-weight:400;font-size:14px}
-.pack-feats{list-style:none;display:flex;flex-direction:column;gap:12px;margin-bottom:22px;flex:1}
-.pack-feats li{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:var(--ink2)}
-.pack-feats li::before{content:"";width:6px;height:6px;border-radius:50%;margin-top:.65em;background:var(--tc);flex-shrink:0}
-.pack-fit{font-size:13.5px;color:var(--ink3);border-top:1px solid var(--line);padding-top:16px;margin-bottom:22px;line-height:1.8}
-.pack-fit b{color:var(--ink2);font-weight:500}
-.pack-order{display:flex;align-items:center;justify-content:center;gap:9px;min-height:50px;border-radius:999px;font-weight:600;font-size:14.5px;border:1px solid var(--line2);transition:background-color .25s ease,color .25s ease,border-color .25s ease}
+.pack.hot{border-color:rgba(255,90,31,.55);background:linear-gradient(180deg,rgba(255,90,31,.07),rgba(255,90,31,0) 46%),var(--bg2)}
+.pack-top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:28px}
+.pack-name{font-size:16px;font-weight:600;color:var(--ink2)}
+.pack-flag{font-size:12px;font-weight:600;padding:4px 12px;border-radius:999px;background:var(--accent);color:#fff;white-space:nowrap}
+.pack-count{font-family:var(--f-lat);font-weight:500;font-size:clamp(60px,5.4vw,84px);line-height:1;letter-spacing:-.045em;margin-top:26px;font-variant-numeric:tabular-nums}
+html[lang="ar"] .pack-count{font-family:var(--f-ar);letter-spacing:0}
+.pack-count small{display:block;font-family:var(--f);font-size:14px;font-weight:400;letter-spacing:0;color:var(--ink3);margin-top:10px}
+.pack-price{font-size:17px;font-weight:600;margin:22px 0 24px;padding-top:18px;border-top:1px solid var(--line)}
+.pack-price b{font-family:var(--f-lat);font-size:28px;font-weight:600;letter-spacing:-.02em}
+html[lang="ar"] .pack-price b{font-family:var(--f-ar)}
+.pack-price span{color:var(--ink3);font-weight:400;font-size:14px;margin-inline-start:4px}
+.pack-fit{font-size:14px;color:var(--ink2);margin-bottom:24px;line-height:1.75;flex:1}
+.pack-fit b{color:var(--ink);font-weight:500}
+.pack-order{display:flex;align-items:center;justify-content:center;gap:9px;min-height:50px;margin-top:auto;border-radius:999px;font-weight:600;font-size:14.5px;border:1px solid var(--line2);transition:background-color .25s ease,color .25s ease,border-color .25s ease}
 .pack-order:hover{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .pack-order svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2}
 html[dir="rtl"] .pack-order svg{transform:scaleX(-1)}
-.pack.gold .pack-order{background:var(--gold);color:#241a06;border-color:var(--gold)}
-.pack.gold .pack-order:hover{background:#f1d596}
+.pack.hot .pack-order{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pack.hot .pack-order:hover{background:#fff}
+.pk-inc{display:flex;flex-wrap:wrap;align-items:center;gap:14px 34px;margin-top:clamp(14px,2vw,24px);padding:22px 28px;border:1px solid var(--line);border-radius:20px}
+.pk-inc-t{font-size:13.5px;color:var(--ink3);white-space:nowrap}
+.pk-inc ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px 30px}
+.pk-inc li{display:flex;align-items:center;gap:10px;font-size:14.5px;color:var(--ink)}
+.pk-inc li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--accent);flex-shrink:0}
+.pk-single{text-align:center;font-size:15px;color:var(--ink2);margin-top:28px}
 
 /* ============ الفورم ============ */
 .glass{background:var(--bg2);border:1px solid var(--line);border-radius:24px}
@@ -564,8 +544,8 @@ html[lang="ar"] .cap-q{font-family:var(--f-ar)}
 body.lb-on{overflow:hidden}
 
 /* الظهور — حركة واحدة هادية */
-.rv{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform 1s var(--ease)}
-.rv.in{opacity:1;transform:none}
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .9s var(--ease),transform 1s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
 .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
 .intro{opacity:0;transform:translateY(18px)}
 .ready .intro{opacity:1;transform:none;transition:opacity 1s var(--ease),transform 1.1s var(--ease);transition-delay:var(--d,0s)}
@@ -593,7 +573,6 @@ html.lenis,html.lenis body{height:auto}
 /* ============ الشاشات الأصغر ============ */
 @media(max-width:1100px){
   .about{grid-template-columns:1fr}
-  .srv{grid-template-columns:repeat(3,minmax(0,1fr))}
   .hp-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
   .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
   .rvw{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -622,12 +601,10 @@ html.lenis,html.lenis body{height:auto}
   .wa-float svg{width:25px;height:25px}
   .rvw{grid-template-columns:1fr}
   .hb-actions .btn{flex:1 1 auto}
-  .hv-chip.k2{inset-inline-end:0}
-  .hv-chip{font-size:12px;padding:8px 14px 8px 8px}
-  .hv-chip .ic{width:30px;height:30px}
-  .srv{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--gut);margin-inline:calc(var(--gut) * -1);padding-inline:var(--gut);scrollbar-width:none;gap:12px}
-  .srv::-webkit-scrollbar{display:none}
-  .srv-c{flex:0 0 64vw;scroll-snap-align:start}
+  .srv-r{grid-template-columns:40px minmax(0,1fr);gap:6px 14px}
+  .srv-d{grid-column:2}
+  .srv-ic{display:none}
+  .srv-r:hover{padding-inline-start:0}
   .bento{grid-template-columns:1fr;gap:36px}
   .hp-grid{grid-template-columns:1fr}
   .mq-item{width:150px}
@@ -652,12 +629,11 @@ html.lenis,html.lenis body{height:auto}
 /* ============ تقليل الحركة ============ */
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important}
-  .rv,.intro{opacity:1;transform:none}
+  .js .rv,.intro{opacity:1;transform:none}
   /* الصفوف بتقف، وتتسحب باليد بدل ما تتحرك لوحدها */
   .mq,.tk{overflow-x:auto;scrollbar-width:none}
   .mq-track,.tk-track{animation:none!important}
   .mo-btn{display:none}
-  .wa-float::after{animation:none}
   /* تبديل كروت الهيرو طلب صريح من كرم، فبيفضل شغال بالتلاشي الهادي */
   .hv-card img{transition-duration:1s!important}
 }
@@ -687,9 +663,9 @@ html.lenis,html.lenis body{height:auto}
           <a class="btn btn-line" id="heroWa" target="_blank" rel="noopener noreferrer"><span data-i18n="cta_wa"></span></a>
         </div>
         <div class="ab-stats">
-          <div class="ab-stat"><b><span class="cnt" data-to="5">0</span><sup>+</sup></b><span data-i18n="st1"></span></div>
-          <div class="ab-stat"><b><span class="cnt" data-to="45">0</span><sup>+</sup></b><span data-i18n="st2"></span></div>
-          <div class="ab-stat"><b><span class="cnt" data-to="850">0</span><sup>+</sup></b><span data-i18n="st3"></span></div>
+          <div class="ab-stat"><b><span class="cnt" data-to="5">5</span><sup>+</sup></b><span data-i18n="st1"></span></div>
+          <div class="ab-stat"><b><span class="cnt" data-to="45">45</span><sup>+</sup></b><span data-i18n="st2"></span></div>
+          <div class="ab-stat"><b><span class="cnt" data-to="850">850</span><sup>+</sup></b><span data-i18n="st3"></span></div>
         </div>
       </div>
       <div class="hero-vis" id="heroVis"></div>
@@ -788,14 +764,15 @@ html.lenis,html.lenis body{height:auto}
   <section class="sec wrap" id="homePacks" style="padding-top:0">
     <div class="sec-head">
       <h2 class="h-l rv" data-i18n="sec_packs_t"></h2>
-      <div class="rv d1"><p class="lead" data-i18n="sec_packs_d"></p><div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px"><a class="btn btn-line" href="#/packs" id="hpAll" style="margin-top:22px"></a><span class="cur-slot"></span></div></div>
+      <div class="rv d1"><p class="lead" data-i18n="sec_packs_d"></p><a class="btn btn-line" href="#/packs" id="hpAll" style="margin-top:22px"></a></div>
     </div>
     <div class="hp-grid" id="hpGrid"></div>
+    <div class="pk-inc rv" id="hpInc"></div>
     <p class="pay-all rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="pay_all"></span></p>
   </section>
 
   <section class="cta wrap">
-    <div class="cta-av rv"><img src="karam.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt=""><i aria-hidden="true"></i></div>
+    <div class="cta-av rv"><img src="karam.jpg" width="1200" height="1200" loading="lazy" decoding="async" alt=""></div>
     <h2 class="h-xl rv" data-i18n="cta_t"></h2>
     <p class="lead rv d1" data-i18n="cta_p"></p>
     <a class="btn btn-solid rv d2" id="ctaWa" target="_blank" rel="noopener noreferrer"><span data-i18n="cta_wa"></span></a>
@@ -822,7 +799,7 @@ html.lenis,html.lenis body{height:auto}
     <div class="prj-top">
       <div>
         <h1 class="prj-title rv" id="prjTitle" translate="no"></h1>
-        <div class="prj-meta rv d1" id="prjCat"></div>
+        <dl class="prj-facts rv d1" id="prjCat"></dl>
       </div>
       <a class="be-btn rv d1" id="beBtn" target="_blank" rel="noopener noreferrer"></a>
     </div>
@@ -830,6 +807,10 @@ html.lenis,html.lenis body{height:auto}
   </section>
   <section class="wrap">
     <div class="prj-grid" id="prjGrid"></div>
+    <div class="prj-ask rv">
+      <p id="prjAskT"></p>
+      <a class="btn btn-solid" id="prjAskBtn" target="_blank" rel="noopener noreferrer"></a>
+    </div>
     <div class="prj-next">
       <small><a href="#/work" data-i18n="prj_back"></a><a id="prjPrev" href="#"></a></small>
       <a class="nx" id="prjNext" href="#"></a>
@@ -842,11 +823,12 @@ html.lenis,html.lenis body{height:auto}
   <section class="page-hero wrap">
     <h1 class="h-xl rv" data-i18n="sec_packs_t"></h1>
     <p class="lead rv d1" data-i18n="sec_packs_d"></p>
-    <div class="rv d2"><span class="cur-slot"></span></div>
   </section>
 
   <section class="wrap" style="padding-top:20px">
     <div class="pack-grid" id="packGrid"></div>
+    <div class="pk-inc rv" id="packInc"></div>
+    <p class="pk-single rv" data-i18n="pk_single"></p>
     <p class="pay-all rv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span data-i18n="pay_all"></span></p>
   </section>
 
@@ -967,7 +949,7 @@ const FORM_URL = 'https://formsubmit.co/ajax/' + FORM_TO;
 
 const WA_NUM  = '201063110138';
 const EMAIL   = 'karammh112@gmail.com';
-const WA = 'https://wa.me/' + WA_NUM + '?text=' + encodeURIComponent('أهلًا كرم، شفت البورتفوليو وعاوز أتكلم معاك عن مشروع');
+const WA = 'https://wa.me/' + WA_NUM + '?text=' + encodeURIComponent('مرحبًا كرم، اطّلعت على أعمالك وأودّ التحدث معك عن مشروع.');
 const BE = 'https://www.behance.net/karamharaaz';
 const LI = 'https://www.linkedin.com/in/karamharaaz/';
 
@@ -1008,11 +990,11 @@ const SOCIALS = [
 
 /* ---------- الخبرات (من الـ CV) ---------- */
 const CAREER = [
-  {co:'Mentad',                yr:'2026 — Now',      roleAr:'مصمم جرافيك أول — بارت تايم، عن بُعد', roleEn:'Senior Graphic Designer — Part-time, Remote', now:true},
-  {co:'BRIXEL Agency',         yr:'2025 — 2026',     roleAr:'مصمم جرافيك أول — فُل تايم، عن بُعد',  roleEn:'Senior Graphic Designer — Full-time, Remote'},
-  {co:'FCA',                   yr:'2024 — 2026',     roleAr:'مصمم جرافيك أول — بارت تايم، عن بُعد', roleEn:'Senior Graphic Designer — Part-time, Remote'},
-  {co:'FP7 McCann',            yr:'2024 — 2025',     roleAr:'مصمم جرافيك أول — تعاقد، عن بُعد',     roleEn:'Senior Graphic Designer — Contract, Remote'},
-  {co:'First Media — Kuwait',  yr:'2023 — 2024',     roleAr:'مصمم جرافيك — بارت تايم، عن بُعد',     roleEn:'Graphic Designer — Part-time, Remote'},
+  {co:'Mentad',                yr:'2026 — Now',      roleAr:'مصمم جرافيك أول — دوام جزئي، عن بُعد', roleEn:'Senior Graphic Designer — Part-time, Remote', now:true},
+  {co:'BRIXEL Agency',         yr:'2025 — 2026',     roleAr:'مصمم جرافيك أول — دوام كامل، عن بُعد',  roleEn:'Senior Graphic Designer — Full-time, Remote'},
+  {co:'FCA',                   yr:'2024 — 2026',     roleAr:'مصمم جرافيك أول — دوام جزئي، عن بُعد', roleEn:'Senior Graphic Designer — Part-time, Remote'},
+  {co:'FP7 McCann',            yr:'2024 — 2025',     roleAr:'مصمم جرافيك أول — عقد مؤقت، عن بُعد',     roleEn:'Senior Graphic Designer — Contract, Remote'},
+  {co:'First Media — Kuwait',  yr:'2023 — 2024',     roleAr:'مصمم جرافيك — دوام جزئي، عن بُعد',     roleEn:'Graphic Designer — Part-time, Remote'},
   {co:'AISS — Dubai',          yr:'2020 — 2021',     roleAr:'مصمم جرافيك — عن بُعد',                roleEn:'Graphic Designer — Remote'},
   {co:'Emara Advertising',     yr:'2019 — 2020',     roleAr:'مصمم جرافيك مبتدئ',                    roleEn:'Junior Graphic Designer'},
 ];
@@ -1021,163 +1003,173 @@ const TOOLS = ['Adobe Photoshop','Adobe Illustrator','Higgsfield','Magnific','Cl
 /* ---------- المشاريع ----------
    لكل مشروع فقرة واحدة (dAr / dEn): الشغل كان لمين، وساعدت البراند في إيه */
 const PROJECTS = [
+  /* ترتيب أول تلات مشاريع ثابت: PORATI ثم RAFEEQ ثم FCA COURSES */
   {id:'porati',color:'#e0a54e',n:'PORATI',yr:'2025',cnt:6,w:1080,h:1350,
    cAr:'سوشيال ميديا — مأكولات',cEn:'Social Media — Food & Beverage',
-   dAr:'أعمالي في تصميم السوشيال ميديا لـPORATI، براند ساندويتشات سعودي. ساعدته يبني شكل دافي ثابت لحسابه، ويعرض منتجاته الجديدة وعروضه ومحتوى رمضان بنفس الروح.',
+   dAr:'أعمالي في تصميم السوشيال ميديا لـPORATI، براند سعودي للساندويتشات. ساعدته على بناء شكل دافئ وثابت لحسابه، وعلى عرض منتجاته الجديدة وعروضه ومحتوى رمضان بالروح نفسها.',
    dEn:'My social media design work for PORATI, a Saudi sandwich brand. I helped it build a warm, consistent look for its account and present new items, offers and Ramadan content in the same style.'},
-
-  {id:'sabiq',color:'#2ea9e0',n:'SABEQ',yr:'2026',cnt:13,w:1080,h:1350,
-   cAr:'سوشيال ميديا — وكالة تسويق',cEn:'Social Media — Marketing Agency',
-   dAr:'أعمالي في تصميم السوشيال ميديا لـSABEQ، وكالة تسويق سعودية. ساعدتها تشرح أفكارها التسويقية في صور بسيطة، وتبان قدام عملائها كوكالة محترفة.',
-   dEn:'My social media design work for SABEQ, a Saudi marketing agency. I helped it explain its marketing ideas in simple images and come across to clients as a professional agency.'},
-
-  {id:'fcacourses',color:'#7a5cf0',n:'FCA COURSES',yr:'2026',cnt:12,w:1065,h:1400,
-   cAr:'إعلانات — تعليم وتدريب',cEn:'Advertising — Education & Training',
-   dAr:'أعمالي في التصميم الإعلاني لـFCA COURSES، برنامج تدريبي بريطاني في إدارة مبيعات مراكز اللياقة موجّه للخليج. ساعدته يوصّل قيمة البرنامج لأصحاب المراكز، ويبان معتمد وجاد.',
-   dEn:'My advertising design work for FCA COURSES, a British training programme in sales management for fitness centres, aimed at the Gulf. I helped it show gym owners the value of the programme and look accredited and serious.'},
-
-  {id:'tomor',color:'#c07a2e',n:'AL KREDA DATES',yr:'2025',cnt:8,w:1080,h:1350,
-   cAr:'سوشيال ميديا — تمور ومنتجاتها',cEn:'Social Media — Dates & Confectionery',
-   dAr:'أعمالي في تصميم السوشيال ميديا للكريدا للتمور، براند تمور من مكة المكرمة. ساعدته يقدّم منتج تراثي بشكل عصري، ويوحّد شكل كل منتجاته من المعمول للحلويات.',
-   dEn:'My social media design work for Al Kreda Dates, a dates brand from Makkah. I helped it present a traditional product in a modern way and give all its products, from maamoul to sweets, one look.'},
 
   {id:'rafeeq',color:'#17a398',n:'RAFEEQ',yr:'2025',cnt:8,w:1050,h:1400,
    cAr:'سوشيال ميديا — سياحة علاجية',cEn:'Social Media — Medical Tourism',
-   dAr:'أعمالي في تصميم السوشيال ميديا لـRAFEEQ، خدمة مرافقة علاجية من السعودية لمصر. ساعدتها تشرح خدمة جديدة على الناس، وتطمّن المسافر قبل رحلته.',
+   dAr:'أعمالي في تصميم السوشيال ميديا لـRAFEEQ، خدمة مرافقة علاجية من السعودية إلى مصر. ساعدتها على شرح خدمة جديدة على الناس، وعلى طمأنة المسافر قبل رحلته.',
    dEn:'My social media design work for RAFEEQ, a medical travel companion service from Saudi Arabia to Egypt. I helped it explain a service that was new to people and reassure travellers before their trip.'},
+
+  {id:'fcacourses',color:'#7a5cf0',n:'FCA COURSES',yr:'2026',cnt:12,w:1065,h:1400,
+   cAr:'إعلانات — تعليم وتدريب',cEn:'Advertising — Education & Training',
+   dAr:'أعمالي في التصميم الإعلاني لـFCA COURSES، برنامج تدريبي بريطاني في إدارة مبيعات مراكز اللياقة موجَّه إلى الخليج. ساعدته على إيصال قيمة البرنامج إلى أصحاب المراكز، وعلى الظهور بمظهر جادّ ومعتمد.',
+   dEn:'My advertising design work for FCA COURSES, a British training programme in sales management for fitness centres, aimed at the Gulf. I helped it show gym owners the value of the programme and look accredited and serious.'},
+
+  {id:'sabiq',color:'#2ea9e0',n:'SABEQ',yr:'2026',cnt:13,w:1080,h:1350,
+   cAr:'سوشيال ميديا — وكالة تسويق',cEn:'Social Media — Marketing Agency',
+   dAr:'أعمالي في تصميم السوشيال ميديا لـSABEQ، وكالة تسويق سعودية. ساعدتها على شرح أفكارها التسويقية في صور بسيطة، وعلى الظهور أمام عملائها بصورة الوكالة المحترفة.',
+   dEn:'My social media design work for SABEQ, a Saudi marketing agency. I helped it explain its marketing ideas in simple images and come across to clients as a professional agency.'},
+
+  {id:'tomor',color:'#c07a2e',n:'AL KREDA DATES',yr:'2025',cnt:8,w:1080,h:1350,
+   cAr:'سوشيال ميديا — تمور ومنتجاتها',cEn:'Social Media — Dates & Confectionery',
+   dAr:'أعمالي في تصميم السوشيال ميديا لـ«الكريدا للتمور»، براند تمور من مكة المكرمة. ساعدته على تقديم منتج تراثي بأسلوب عصري، وعلى توحيد شكل منتجاته كلها، من المعمول إلى الحلويات.',
+   dEn:'My social media design work for Al Kreda Dates, a dates brand from Makkah. I helped it present a traditional product in a modern way and give all its products, from maamoul to sweets, one look.'},
 
   {id:'tirawi',color:'#17b6c9',n:'TIRAWI',yr:'2026',cnt:8,w:1080,h:1440,
    cAr:'سوشيال ميديا — مطابخ وأثاث خشبي',cEn:'Social Media — Kitchens & Woodwork',
-   dAr:'أعمالي في تصميم السوشيال ميديا لـTIRAWI، مصنع مطابخ وأثاث خشبي. ساعدته يتميّز عن الورش الشبه بعض بأفكار بصرية مختلفة، ويثبّت لون واحد يتعرف بيه.',
+   dAr:'أعمالي في تصميم السوشيال ميديا لـTIRAWI، مصنع مطابخ وأثاث خشبي. ساعدته على التميّز عن الورش المتشابهة بأفكار بصرية مختلفة، وعلى تثبيت لون واحد يُعرَف به.',
    dEn:'My social media design work for TIRAWI, a maker of kitchens and wooden furniture. I helped it stand apart from similar workshops with distinct visual ideas and settle on one colour it is known by.'},
 
   {id:'accounting',color:'#1f4f9c',n:'AL HAMLI & PARTNERS',yr:'2026',cnt:11,w:1080,h:1080,
    cAr:'سوشيال ميديا — محاسبة واستشارات مالية',cEn:'Social Media — Accounting & Advisory',
-   dAr:'أعمالي في تصميم السوشيال ميديا لـAL HAMLI & PARTNERS، مكتب محاسبة ومراجعة سعودي. ساعدته يبسّط مواضيع زي الزكاة والضرائب لصاحب الشركة، ويحسّن صورته كمؤسسة كبيرة.',
+   dAr:'أعمالي في تصميم السوشيال ميديا لـAL HAMLI & PARTNERS، مكتب محاسبة ومراجعة سعودي. ساعدته على تبسيط موضوعات مثل الزكاة والضرائب لأصحاب الشركات، وعلى تعزيز صورته بوصفه مؤسسة كبيرة.',
    dEn:'My social media design work for AL HAMLI & PARTNERS, a Saudi accounting and audit firm. I helped it simplify subjects like zakat and tax for business owners and strengthen its image as a large institution.'},
 
   {id:'skymed',color:'#2b8fd6',n:'SKYMED',yr:'2026',cnt:10,w:1080,h:1350,
    cAr:'سوشيال ميديا — رعاية سمعية ونطق',cEn:'Social Media — Hearing & Speech Care',
-   dAr:'أعمالي في تصميم السوشيال ميديا لـSKYMED، مركز سمعيات ونطق. ساعدته يوعّي الأهل بأهمية الفحص المبكر بهدوء ومن غير تخويف.',
+   dAr:'أعمالي في تصميم السوشيال ميديا لـSKYMED، مركز للسمعيات والنطق. ساعدته على توعية الأهل بأهمية الفحص المبكر بهدوء ومن دون تخويف.',
    dEn:'My social media design work for SKYMED, a hearing and speech centre. I helped it raise awareness of early screening among parents in a calm way, without scaring them.'},
 
   {id:'careoncall',color:'#8b5cf6',n:'CARE ON CALL',yr:'2026',cnt:9,w:1080,h:1350,
    cAr:'سوشيال ميديا — رعاية صحية منزلية',cEn:'Social Media — Home Healthcare',
-   dAr:'أعمالي في تصميم السوشيال ميديا لـCARE ON CALL، خدمة رعاية طبية في البيت. ساعدتها تعرض خدماتها بشكل مرتّب وواضح يزوّد ثقة المريض فيها.',
+   dAr:'أعمالي في تصميم السوشيال ميديا لـCARE ON CALL، خدمة رعاية طبية منزلية. ساعدتها على عرض خدماتها بشكل مرتّب وواضح يعزّز ثقة المريض بها.',
    dEn:'My social media design work for CARE ON CALL, a home healthcare service. I helped it present its services in a clear, organised way that builds patient trust.'},
 
   {id:'adyar',color:'#c9a05e',n:'ADYAR',yr:'2026',cnt:8,w:1080,h:1350,
    cAr:'سوشيال ميديا — مجوهرات',cEn:'Social Media — Fine Jewellery',
-   dAr:'أعمالي في تصميم السوشيال ميديا لـADYAR للمجوهرات. ساعدتها تبان براند راقي وهادي، بشكل واحد للسبائك والألماس والقطع اليومية.',
+   dAr:'أعمالي في تصميم السوشيال ميديا لـADYAR للمجوهرات. ساعدتها على الظهور براندًا راقيًا وهادئًا، بشكل واحد يجمع السبائك والألماس والقطع اليومية.',
    dEn:'My social media design work for ADYAR Jewellery. I helped it look refined and quiet, with one look across ingots, diamonds and everyday pieces.'},
 
   {id:'baraa',color:'#2a74cf',n:'AL-BARAA AC',yr:'2025',cnt:10,w:1050,h:1400,
    cAr:'إعلانات — تكييف وتبريد',cEn:'Advertising — Air Conditioning',
-   dAr:'أعمالي في التصميم الإعلاني لـAL-BARAA AC، وكيل تكييف في رام الله. ساعدته يبيع التكييف بالإحساس اللي بيديه في البيت، بحملة واحدة للصيف والشتا.',
+   dAr:'أعمالي في التصميم الإعلاني لـAL-BARAA AC، وكيل أجهزة تكييف في رام الله. ساعدته على بيع التكييف من خلال الإحساس الذي يمنحه في البيت، بحملة واحدة للصيف والشتاء.',
    dEn:'My advertising design work for AL-BARAA AC, an air-conditioning dealer in Ramallah. I helped it sell air conditioning through the feeling it gives at home, with one campaign for summer and winter.'},
 
   {id:'fcafitness',color:'#1b8fd6',n:'FCA FITNESS',yr:'2025',cnt:16,w:1080,h:1080,
    cAr:'سوشيال ميديا — استشارات رياضية',cEn:'Social Media — Sports Consulting',
-   dAr:'أعمالي في تصميم السوشيال ميديا لـFCA FITNESS، أكاديمية استشارات لياقة. ساعدتها تكلّم المدربين وأصحاب المراكز من حساب واحد بالعربي والإنجليزي.',
+   dAr:'أعمالي في تصميم السوشيال ميديا لـFCA FITNESS، أكاديمية استشارات في اللياقة. ساعدتها على مخاطبة المدربين وأصحاب المراكز من حساب واحد بالعربية والإنجليزية.',
    dEn:'My social media design work for FCA FITNESS, a fitness consulting academy. I helped it speak to trainers and gym owners from one account, in Arabic and English.'},
 
   {id:'verno',color:'#7fa8c9',n:'VERNO',yr:'2025',cnt:6,w:1080,h:1350,
    cAr:'سوشيال ميديا — ملابس شتوية',cEn:'Social Media — Winterwear',
-   dAr:'أعمالي في تصميم السوشيال ميديا لـVERNO، براند ملابس شتوية سعودي. ساعدته يوصّل إحساس الدفا في صورة واحدة تتفهم من أول نظرة.',
+   dAr:'أعمالي في تصميم السوشيال ميديا لـVERNO، براند سعودي للملابس الشتوية. ساعدته على إيصال إحساس الدفء في صورة واحدة تُفهَم من النظرة الأولى.',
    dEn:'My social media design work for VERNO, a Saudi winterwear brand. I helped it get the feeling of warmth across in a single image that is clear at a glance.'},
 
   {id:'maalem',color:'#17855f',n:'MALDORA',yr:'2025',cnt:6,w:1080,h:1350,
    cAr:'سوشيال ميديا — عطور',cEn:'Social Media — Fragrance',
-   dAr:'أعمالي في تصميم السوشيال ميديا لـMALDORA للعطور. ساعدته يبان براند فخم، بمشاهد Manipulation طبيعية حوالين القزازة.',
+   dAr:'أعمالي في تصميم السوشيال ميديا لـMALDORA للعطور. ساعدته على الظهور براندًا فاخرًا، بمشاهد Manipulation طبيعية حول الزجاجة.',
    dEn:'My social media design work for MALDORA fragrances. I helped it look premium, with composited natural scenes around the bottle.'},
 
   {id:'yallabaytak',color:'#3ca06f',n:'YALLA BAYTAK',yr:'2025',cnt:6,w:1080,h:1350,
    cAr:'إعلانات — عقارات',cEn:'Advertising — Real Estate',
-   dAr:'أعمالي في التصميم الإعلاني لـYALLA BAYTAK، منصة عقارية إماراتية. ساعدتها تشرح خدمتها ببساطة، ميزة واحدة في كل تصميم، بالعربي والإنجليزي.',
+   dAr:'أعمالي في التصميم الإعلاني لـYALLA BAYTAK، منصة عقارية إماراتية. ساعدتها على شرح خدمتها ببساطة، بميزة واحدة في كل تصميم، بالعربية والإنجليزية.',
    dEn:'My advertising design work for YALLA BAYTAK, a UAE property platform. I helped it explain its service simply, one benefit per design, in Arabic and English.'},
 
   {id:'formula1',color:'#e14a3a',n:'FORMULA 1',yr:'2025',cnt:4,w:1080,h:1352,
    cAr:'Manipulation — بوسترات رياضية',cEn:'Manipulation — Sports Posters',
-   dAr:'أعمالي في الـManipulation: سلسلة بوسترات لسواقين فورمولا 1، بتركيب وريتاتش وإضاءة درامية.',
+   dAr:'أعمالي في الـManipulation: سلسلة بوسترات لسائقي فورمولا 1، بتركيب وريتاتش وإضاءة درامية.',
    dEn:'My manipulation work: a poster series of Formula 1 drivers, with compositing, retouching and dramatic light.'},
 
   {id:'furniture',color:'#a08b6d',n:'ONE HOUSE',yr:'2025',cnt:6,w:1080,h:1350,
    cAr:'إعلانات — أثاث وديكور',cEn:'Advertising — Furniture & Decor',
-   dAr:'أعمالي في التصميم الإعلاني لـONE HOUSE، معرض أثاث. ساعدته يبيّن خامة كل قطعة، ويشجّع الناس تزور المعرض.',
+   dAr:'أعمالي في التصميم الإعلاني لـONE HOUSE، معرض أثاث. ساعدته على إبراز خامة كل قطعة، وعلى تشجيع الناس على زيارة المعرض.',
    dEn:'My advertising design work for ONE HOUSE, a furniture showroom. I helped it show the material of each piece and encourage people to visit.'},
 ];
 
 /* ---------- الترجمات ---------- */
 const STR = {
   ar:{
-    logo:'كرم حراز', nav_home:'الرئيسية', nav_work:'أعمالي', nav_about:'من أنا', nav_packs:'الباقات', nav_wa:'كلمني',
-    skip:'تخطَّ إلى المحتوى', reel_lbl:'لمحة من التصاميم',
+    logo:'كرم حراز', nav_home:'الرئيسية', nav_work:'الأعمال', nav_about:'نبذة عني', nav_packs:'الباقات', nav_wa:'تواصل معي',
+    skip:'انتقل إلى المحتوى',
     hero_label:'متاح لمشاريع جديدة',
-    hero_t1:'كرم', hero_t2:'حراز',
-    hero_sub:'مصمم جرافيك متخصص في السوشيال ميديا والإعلانات. بساعد البراندات تبان وتبيع من خلال تصاميم توقّف السكرول. أكثر من 5 سنوات خبرة، وأشتغل عن بُعد مع عملاء في مصر والخليج وأوروبا.',
-    roles:['Social Media Design','Visual Identity','Advertising Design','Poster Design','Manipulation Design'],
-    st1:'سنوات خبرة', st2:'براند اشتغلت معاه', st3:'تصميم اتسلّم',
-    cta_work:'شوف أعمالي', cta_wa:'كلمني واتساب', follow:'تابعني',
-    badge_t:'مصمم سوشيال ميديا وإعلانات',
-    sec_work_n:'أعمالي', sec_work_t:'مشاريع مختارة', sec_work_d:'كل مشروع هنا وراءه قصة — اضغط على أي مشروع لتشاهد التصاميم كاملة.',
-    view_all:'عرض كل الأعمال',
-    ab_n:'من أنا', ab_t:'خمس سنوات جنب البراندات', ab_d:'من أول كونسبت لآخر ريتاتش — وكالات وبراندات مباشرة في أربع أسواق.',
-    ab_lede:'أنا كرم — مصمم جرافيك من مصر، بشتغل عن بُعد مع <b>وكالات وبراندات</b> في مصر والخليج وشمال أفريقيا وأوروبا.',
-    ab_body:'تخصصي الأساسي: تصميم السوشيال ميديا، الإعلانات، الهوية البصرية، وشغل المانيبوليشن. اشتغلت في المأكولات والمشروبات، الرعاية الصحية، العقارات، الريتيل، والسياحة — وكل قطاع فيهم علّمني إن التصميم الشغّال هو اللي بيفهم جمهوره الأول.',
+    hb_title:'مصمم جرافيك للسوشيال&nbsp;ميديا <em>والإعلانات</em>',
+    hb_sub:'أنا كرم حراز، مصمم جرافيك من مصر. منذ أكثر من خمس سنوات أصمّم منشورات وحملات لبراندات في السعودية والخليج ومصر وأوروبا.',
+    cta_work:'شاهد أعمالي', cta_wa:'راسلني على واتساب', wa_float:'راسلني على واتساب',
+    st1:'سنوات خبرة', st2:'براندًا تعاونت معه', st3:'تصميمًا سلّمته',
+    wall_t:'أحدث أعمالي', wall_btn:'كل الأعمال',
+    mo_pause:'إيقاف الحركة', mo_play:'تشغيل الحركة',
+    brands_t:'براندات صمّمت لها في السعودية والخليج ومصر وأوروبا',
+    srv_t:'ماذا أصمّم', srv_d:'هذا ما أعمل عليه كل يوم.',
+    srv1t:'تصاميم السوشيال ميديا', srv1d:'منشورات وستوريز وكاروسيل كل شهر، بشكل واحد ثابت للحساب كله.',
+    srv2t:'Advertising Design', srv2d:'تصاميم إعلانية، يحمل كل منها عرضًا واحدًا ورسالة واحدة.',
+    srv3t:'Key Visual', srv3d:'الصورة الرئيسية لحملة أو منتج جديد أو موسم مثل رمضان.',
+    srv4t:'Manipulation', srv4d:'أدمج عدة صور في مشهد واحد يبدو كأنه صُوِّر في لقطة واحدة.',
+    srv5t:'الـAI في التصميم', srv5d:'أستخدم Higgsfield وMagnific، وأدوات مثل Claude وChatGPT وFlow.',
+    sel_t:'أعمال مختارة', sel_d:'افتح أي مشروع لتشاهد تصاميمه كلها.',
+    all_t:'بقية المشاريع في صفحة الأعمال.', all_btn:'شاهد كل المشاريع ({n})',
+    sec_work_t2:'كل الأعمال', sec_work_d:'افتح أي مشروع لتشاهد تصاميمه كلها.',
+    ab_t:'أكثر من خمس سنوات في التصميم الجرافيكي', ab_place:'مصر',
+    ab_lede:'أنا كرم، مصمم جرافيك من مصر، أعمل عن بُعد مع <b>وكالات وبراندات</b> في مصر والخليج وشمال أفريقيا وأوروبا.',
+    ab_body:'أعمل في السوشيال ميديا والإعلانات والـKey Visual والـManipulation والأعمال التجارية (Commercial)، وأستخدم الـAI في التصميم. عملت مع عملاء في المأكولات والمشروبات، والرعاية الصحية، والعقارات، والتجزئة، والسياحة، وتعاونت مع وكالات مثل FP7 McCann وBRIXEL، وأعمل حاليًا مع Mentad.',
     ab_tl_n:'الخبرات',
-    am_loc:'المكان', am_loc_v:'مصر · متاح ريموت',
-    am_lang:'اللغات', am_lang_v:'عربي (لغة أم) · إنجليزي (احترافي)',
-    am_sect:'القطاعات', am_sect_v:'مأكولات ومشروبات · رعاية صحية · عقارات · ريتيل · سياحة · رياضة',
-    am_focus:'التخصص', am_focus_v:'سوشيال ميديا · إعلانات · هوية بصرية · مانيبوليشن',
+    am_loc:'مكان الإقامة', am_loc_v:'مصر، ومتاح للعمل عن بُعد',
+    am_lang:'اللغات', am_lang_v:'العربية (اللغة الأم) والإنجليزية (مستوى احترافي)',
+    am_sect:'القطاعات', am_sect_v:'المأكولات والمشروبات، والرعاية الصحية، والعقارات، والتجزئة، والسياحة، والرياضة',
+    am_focus:'التخصص', am_focus_v:'السوشيال ميديا، والإعلانات، والـKey Visual، والـManipulation، والأعمال التجارية، والـAI في التصميم',
     am_tools:'الأدوات',
-    pr_n:'طريقة الشغل', pr_t:'إزاي بنشتغل مع بعض', pr_d:'أربع خطوات واضحة — تعرف في كل لحظة إحنا فين وإيه اللي جاي.',
-    p1t:'البريف', p1d:'نتكلم عن البراند والجمهور والهدف. بتطلع من المكالمة دي وأنا فاهم بتبيع لمين وليه.',
-    p2t:'الاتجاه البصري', p2d:'أبعتلك اتجاه بصري مقترح — ألوان وخطوط وأول تصميم. نتفق على الروح قبل ما ننتج.',
-    p3t:'التنفيذ', p3d:'أنتج الباقة كاملة على الاتجاه المتفق عليه، وأبعتلك أول دفعة للمراجعة.',
-    p4t:'التسليم', p4d:'الملفات النهائية بكل المقاسات والصيغ اللي محتاجها — جاهزة للنشر على طول.',
-    feat_n:'ليه أنا؟', feat_t:'اللي هتاخده لما نشتغل مع بعض', feat_d:'مش مجرد تصاميم — ده شغل مبني على فهم السوق والجمهور.',
-    f1t:'تسليم سريع', f1d:'مواعيد واضحة والتزام كامل — التصميم يوصلك في وقته من غير متابعة منك.',
-    f2t:'جودة تفرق', f2d:'تفاصيل مدروسة من أول الخط لآخر ظل — شغل يليق ببراندك ويخليه يبان.',
-    f3t:'فهم للسوق', f3d:'خبرة مع براندات مصرية وخليجية — أعرف الجمهور بيوقف عند إيه.',
-    f4t:'تواصل سهل', f4d:'رد سريع ووضوح كامل في كل خطوة — من أول رسالة لحد التسليم.',
-    prj_back:'→ رجوع للأعمال', prj_prev:'المشروع السابق', prj_next:'المشروع التالي', prj_be:'شوف على Behance',
-    prj_brief:'البريف', prj_app:'الأسلوب', prj_out:'النتيجة',
+    pr_t:'كيف نعمل معًا', pr_d:'أربع خطوات، من أول مكالمة حتى الملفات النهائية.',
+    p1t:'البريف', p1d:'نتحدث عن البراند وجمهوره وهدفك من التصاميم، لأعرف لمن تبيع.',
+    p2t:'الاتجاه البصري', p2d:'أرسل إليك الألوان والخطوط وأول تصميم، ونتفق على الشكل قبل أن أكمل البقية.',
+    p3t:'التنفيذ', p3d:'أصمّم بقية الباقة على الشكل المتفق عليه، وأرسل إليك أول دفعة لمراجعتها.',
+    p4t:'التسليم', p4d:'تستلم الملفات النهائية بالمقاسات والصيغ التي تحتاجها، جاهزة للنشر.',
+    feat_t:'لماذا تعمل معي', feat_d:'أكثر من خمس سنوات، وأكثر من 45 براندًا، وأكثر من 850 تصميمًا.',
+    f1t:'خبرة مع الوكالات', f1d:'عملت مع وكالات مثل FP7 McCann وBRIXEL وFirst Media، فالبريفات والمواعيد جزء معتاد من عملي.',
+    f2t:'أعرف السوق الخليجي', f2d:'جزء كبير من عملي لبراندات في السعودية والكويت والإمارات، وأصمّم بالعربية والإنجليزية.',
+    f3t:'كل شيء متفق عليه مسبقًا', f3d:'تحدد كل باقة عدد التصاميم والتعديلات قبل أن نبدأ، فتعرف ما ستستلمه من اليوم الأول.',
+    f4t:'تتعامل معي مباشرة', f4d:'تراسلني على واتساب مباشرة، من أول رسالة حتى التسليم.',
+    rv_t:'ماذا يقول العملاء', rv_d:'كلمات حقيقية من براندات عملت معها.',
+    prj_of:'المشروع {i} من {n}', prj_next_l:'المشروع التالي', prj_back:'العودة إلى كل الأعمال', prj_prev:'المشروع السابق',
+    prj_be:'أعمالي على Behance', prj_type:'النوع', prj_sector:'القطاع', prj_year:'السنة', prj_count:'التصاميم', prj_size:'المقاس',
+    prj_ask:'تريد تصاميم مشابهة لبراندك؟', prj_ask_btn:'تحدّث معي عن مشروعك',
+    prj_wa:'مرحبًا كرم، شاهدت مشروع {p} في موقعك، وأودّ تصاميم مشابهة لبراندي.',
     lb_close:'إغلاق العارض', lb_prev:'الصورة السابقة', lb_next:'الصورة التالية', lb_open:'تكبير الصورة',
-    sec_packs_n:'الباقات', sec_packs_t:'باقات التصميم الشهرية', sec_packs_d:'باقة ثابتة كل شهر — تصاميم احترافية بتسليم منتظم، من غير ما تشيل هم التصميم خالص.',
+    sec_packs_t:'باقات التصميم الشهرية', sec_packs_d:'عدد ثابت من التصاميم كل شهر بسعر ثابت، والمزايا نفسها في كل باقة.',
     pack1:'باقة البداية', pack2:'باقة النمو', pack3:'باقة الشريك',
-    hot:'الأكثر طلبًا', vip:'الأشمل',
-    posts_m:'تصميم / شهر', sar:'دولار / شهريًا',
-    f1_1:'6 تصاميم سوشيال ميديا', f1_2:'منصة واحدة (إنستجرام)', f1_3:'تعديلان على كل تصميم', f1_4:'تسليم خلال أسبوع',
-    f2_1:'12 تصميم سوشيال ميديا', f2_2:'منصتان + تكييف المقاسات', f2_3:'تصاميم كاروسيل ضمن العدد', f2_4:'تعديلات مفتوحة في حدود الاتجاه المتفق عليه',
-    f3_1:'30 تصميم — حضور يومي كامل', f3_2:'كل المنصات + ستوريز + أغلفة', f3_3:'إشراف على الاتجاه الفني الكامل', f3_4:'أولوية في التسليم',
-    fit_l:'مناسبة لـ:',
-    fit1:'براند صغير يبدأ يظهر بشكل ثابت.', fit2:'براند يريد حضورًا يوميًا وثباتًا بصريًا.', fit3:'براند يريد مصممًا يكون جزءًا من الفريق، لا مجرد منفّذ.',
-    order:'اطلبها',
-    form_t:'اطلب باقتك من هنا', form_d:'املأ البيانات دي وهتوصلني رسالة مرتبة على واتساب — نرد عليك في أسرع وقت.',
-    fm_name:'اسمك', fm_brand:'اسم البراند', fm_contact:'وسيلة التواصل', fm_contact_ph:'رقم واتساب أو إيميل…',
-    fm_pack:'اختار الباقة', fm_pack_ch:'— اختار —',
-    fm_msg:'تفاصيل مشروعك', fm_msg_ph:'احكِ لي عن مشروعك — بتبيع إيه، جمهورك مين، وعندك ألوان أو ستايل معين…',
-    fm_bot:'لو أنت إنسان، اترك هذه الخانة فارغة', fm_cap:'الناتج…',
-    fm_send:'ابعت الطلب على واتساب', fm_err:'في بيانات ناقصة — كمّلها وابعت تاني', fm_cap_err:'إجابة التحقق غير صحيحة — حاول مرة أخرى',
-    fm_ok:'تمام، وصلني طلبك — بنفتحلك واتساب دلوقتي…',
-    fm_sending:'جارٍ الإرسال…',
-    fm_ok_wa:'بنفتحلك واتساب دلوقتي عشان تبعتلي الطلب…',
-    pay_n:'الدفع', pay_t:'طرق الدفع', pay_d:'اختار الطريقة اللي تناسبك — الدفع الدولي لأي مكان في العالم، والتحويل المحلي جوه مصر.',
+    hot:'الأكثر طلبًا', cur:'ريال', per_m:'شهريًا', a_month:'شهريًا',
+    pk_inc_t:'تشمل كل باقة',
+    pk_inc1:'مقاسان لكل تصميم: بوست وستوري', pk_inc2:'تعديلان على كل تصميم', pk_inc3:'اتجاه بصري واحد يطابق هوية البراند', pk_inc4:'ملفات عالية الجودة جاهزة للنشر',
+    pk_single:'تحتاج إلى تصميم واحد فقط؟ التصميم المنفرد بـ50 ريالًا.',
+    fit_l:'تناسب:',
+    fit1:'براندًا صغيرًا يريد الظهور بانتظام.', fit2:'براندًا ينشر كل بضعة أيام بشكل واحد ثابت.', fit3:'براندًا ينشر يوميًا ويريد مصممًا يعمل كأنه من فريقه.',
+    order:'اطلب الباقة', hp_more:'التفاصيل', hp_btn:'قارن بين الباقات',
+    form_t:'اطلب باقتك', form_d:'اكتب بياناتك هنا، وسيصلني طلبك مرتّبًا على واتساب، وأرد عليك في أقرب وقت.',
+    fm_name:'الاسم', fm_brand:'اسم البراند', fm_contact:'وسيلة التواصل', fm_contact_ph:'رقم واتساب أو بريد إلكتروني…',
+    fm_pack:'الباقة', fm_pack_ch:'اختر الباقة',
+    fm_msg:'تفاصيل مشروعك', fm_msg_ph:'حدّثني عن مشروعك: ماذا تبيع، ومن جمهورك، وهل لديك ألوان أو أسلوب معيّن…',
+    fm_bot:'إذا كنت إنسانًا، فاترك هذه الخانة فارغة', fm_cap:'الناتج…',
+    fm_send:'أرسل الطلب على واتساب', fm_err:'بعض البيانات ناقصة. أكملها ثم أرسل مرة أخرى.', fm_cap_err:'إجابة التحقق غير صحيحة. جرّب السؤال الجديد.',
+    fm_ok:'وصلني طلبك، وجارٍ فتح واتساب الآن…', fm_sending:'جارٍ الإرسال…', fm_ok_wa:'جارٍ فتح واتساب لترسل إليّ الطلب…',
+    pay_t:'طرق الدفع', pay_d:'اختر الطريقة التي تناسبك: دفع دولي من أي مكان في العالم، أو تحويل محلي داخل مصر.',
     pay_eg_t:'داخل مصر', pay_eg_s:'تحويل محلي بالجنيه المصري',
     pay_intl_t:'دولي', pay_intl_s:'للعملاء في الخليج وأوروبا وأي مكان في العالم',
     pay_vf:'فودافون كاش', pay_vf_d:'تحويل فوري من محفظتك',
-    pay_ip:'إنستاباي', pay_ip_d:'من أي بنك مصري، 24/7',
-    pay_bank:'تحويل بنكي', pay_bank_d:'محلي أو دولي بالـ IBAN',
-    pay_wise:'Wise', pay_wise_d:'أفضل سعر تحويل — ادفع بأي عملة',
+    pay_ip:'إنستاباي', pay_ip_d:'من أي بنك مصري، على مدار الساعة',
+    pay_bank:'تحويل بنكي', pay_bank_d:'محلي أو دولي عبر رقم IBAN',
+    pay_wise:'Wise', pay_wise_d:'أفضل سعر تحويل، وتدفع بأي عملة',
     pay_pp:'PayPal', pay_pp_d:'الأسرع للمشاريع الصغيرة والدفعة الأولى',
-    pay_go:'ادفع الآن', pay_ask:'اطلب التفاصيل', pay_show:'شوف البيانات', pay_copy:'انسخ', pay_copied:'تم النسخ',
+    pay_go:'ادفع الآن', pay_ask:'اطلب التفاصيل', pay_show:'عرض البيانات', pay_copy:'نسخ', pay_copied:'تم النسخ',
     pay_holder:'اسم صاحب الحساب', pay_bank_l:'البنك والفرع', pay_num:'الرقم', pay_addr:'العنوان',
-    pay_tr1:'دفعة مقدمة <span dir="ltr">50%</span>', pay_tr1d:'نبدأ الشغل بعد الدفعة الأولى، والباقي عند التسليم النهائي.',
-    pay_tr2:'فاتورة لكل دفعة', pay_tr2d:'تستلم فاتورة مكتوبة بكل بند — مناسبة لمحاسبة الشركات.',
-    pay_tr3:'رسوم التحويل', pay_tr3d:'رسوم التحويل الدولي على العميل — وبختار دايمًا أرخص طريقة متاحة.',
-    pay_note:'بعد الدفع، ابعتلي إثبات التحويل على واتساب عشان نبدأ على طول.',
-    cta_t:'جاهز نخلي براندك يبان؟', cta_p:'ابعتلي رسالة ورد عليك في أقرب وقت — أول استشارة مجانية.',
-    foot_r:'© 2026 كرم حراز — كل الحقوق محفوظة', foot_m:'صُنع بشغف في مصر',
+    pay_tr1:'دفعة مقدمة <span dir="ltr">50%</span>', pay_tr1d:'نبدأ العمل بعد الدفعة الأولى، والباقي عند التسليم النهائي.',
+    pay_tr2:'فاتورة لكل دفعة', pay_tr2d:'تستلم فاتورة مكتوبة مفصّلة بكل بند، مناسبة لمحاسبة الشركات.',
+    pay_tr3:'رسوم التحويل', pay_tr3d:'رسوم التحويل الدولي على العميل، وأختار دائمًا أرخص طريقة متاحة.',
+    pay_note:'بعد الدفع، أرسل إليّ إثبات التحويل على واتساب لنبدأ فورًا.',
+    pay_all:'جميع طرق الدفع متاحة',
+    cta_t:'لديك براند يحتاج إلى تصاميم؟', cta_p:'راسلني على واتساب، والاستشارة الأولى مجانية.',
+    foot_r:'© 2026 كرم حراز',
   },
   en:{
     logo:'Karam Haraz', nav_home:'Home', nav_work:'Work', nav_about:'About', nav_packs:'Packages', nav_wa:'Contact',
@@ -1268,76 +1260,6 @@ function t(k){ const v = STR[LANG] && STR[LANG][k]; return (v===undefined ? (STR
    - تخصصه بالظبط: سوشيال ميديا، إعلانات، كي فيجوال، مانيبوليشن، الـAI في التصميم
      (مش هوية بصرية، مش لوجوهات، مش UI/UX، مش 3D)
    ══════════════════════════════════════════════════════════ */
-Object.assign(STR.ar, {
-  nav_wa:'كلّمني',
-  hero_label:'متاح لمشاريع جديدة',
-  hb_title:'مصمم جرافيك للسوشيال&nbsp;ميديا <em>والإعلانات</em>',
-  hv_role:'مصمم سوشيال ميديا وإعلانات', hv_designs:'تصميم', hv_brands:'لـ{n} براند في المعرض',
-  wall_t:'آخر شغلي', wall_btn:'كل الأعمال',
-  mo_pause:'وقّف الحركة', mo_play:'شغّل الحركة',
-  brands_t:'براندات صمّمت لها في السعودية والخليج ومصر وأوروبا',
-  srv_t:'بصمّم إيه', srv_d:'ده اللي بشتغل فيه كل يوم.',
-  srv1t:'تصاميم سوشيال ميديا', srv1d:'بوستات وكاروسيل وستوريز كل شهر، بشكل واحد ثابت للحساب كله.',
-  srv2t:'Advertising Design', srv2d:'تصاميم إعلانية، كل تصميم فيه عرض واحد ورسالة واحدة.',
-  srv3t:'Key Visual', srv3d:'الصورة الرئيسية لحملة أو منتج جديد أو موسم زي رمضان.',
-  srv4t:'Manipulation', srv4d:'بركّب كذا صورة في مشهد واحد يبان كأنه متصوّر مرة واحدة.',
-  srv5t:'الـAI في التصميم', srv5d:'بستخدم Higgsfield وMagnific، وأدوات زي Claude وChatGPT وFlow.',
-  sel_d:'افتح أي مشروع وشوف كل تصاميمه والبريف بتاعه.',
-  hp_more:'التفاصيل', hp_btn:'قارن الباقات',
-  cur_l:'الأسعار بـ', per_m:'/ شهريًا', wa_float:'كلّمني واتساب',
-  rv_t:'العملاء بيقولوا إيه', rv_d:'كلام حقيقي من براندات اشتغلت معاها.',
-  hb_sub:'أنا كرم حراز من مصر. بقالي أكتر من خمس سنين بصمّم بوستات وحملات لبراندات في السعودية والخليج ومصر وأوروبا.',
-  cta_work:'شوف أعمالي', cta_wa:'كلّمني واتساب',
-  st1:'سنين خبرة', st2:'براند اشتغلت معاه', st3:'تصميم اتسلّم',
-  sel_t:'أعمال مختارة',
-  pb_open:'افتح المشروع', pb_n:'{n} تصميم',
-  all_t:'باقي المشاريع في صفحة الأعمال.', all_btn:'شوف الـ{n} مشروع كلهم',
-  hero_pause:'وقّف العرض', hero_play:'شغّل العرض',
-  ab_t:'أكتر من خمس سنين في تصميم الجرافيك',
-  ab_place:'مصر',
-  ab_lede:'أنا كرم، مصمم جرافيك من مصر، بشتغل عن بُعد مع <b>وكالات وبراندات</b> في مصر والخليج وشمال أفريقيا وأوروبا.',
-  ab_body:'بشتغل في السوشيال ميديا والإعلانات والـKey Visual والـManipulation والشغل الـCommercial، وبستخدم الـAI في التصميم. عملائي كانوا في المأكولات والمشروبات، والرعاية الصحية، والعقارات، والريتيل، والسياحة. اشتغلت مع وكالات زي FP7 McCann وBRIXEL، وحاليًا مع Mentad.',
-  am_focus_v:'سوشيال ميديا، إعلانات، Key Visual، Manipulation، Commercial، والـAI في التصميم',
-  am_loc_v:'مصر، ومتاح عن بُعد',
-  am_lang_v:'العربي (لغتي الأم) والإنجليزي (احترافي)',
-  am_sect_v:'مأكولات ومشروبات، رعاية صحية، عقارات، ريتيل، سياحة، ورياضة',
-  pr_d:'أربع خطوات، من أول مكالمة لحد الملفات النهائية.',
-  feat_d:'أكتر من خمس سنين، وأكتر من 45 براند، وأكتر من 850 تصميم.',
-  sec_work_t2:'كل الأعمال',
-  sec_work_d:'افتح أي مشروع وشوف كل تصاميمه.',
-  sec_packs_d:'عدد تصاميم ثابت كل شهر بسعر ثابت.',
-  prj_of:'مشروع {i} من {n}', prj_next_l:'المشروع اللي بعده', prj_back:'رجوع لكل الأعمال', prj_prev:'المشروع اللي قبله',
-  prj_be:'شوفه على Behance',
-  fm_pack_ch:'اختار الباقة',
-  form_d:'اكتب بياناتك هنا وهيوصلني طلبك مرتّب على واتساب، وهرد عليك في أسرع وقت.',
-  cta_t:'عندك براند محتاج تصاميم؟',
-  cta_p:'ابعتلي على واتساب. أول استشارة مجانية.',
-  pay_d:'اختار الطريقة اللي تناسبك: دفع دولي من أي مكان في العالم، أو تحويل محلي جوه مصر.',
-  pay_tr1d:'بنبدأ الشغل بعد الدفعة الأولى، والباقي عند التسليم النهائي.',
-  pay_tr3d:'رسوم التحويل الدولي على العميل، وبختار دايمًا أرخص طريقة متاحة.',
-  pay_wise_d:'أحسن سعر تحويل، وتدفع بأي عملة',
-  foot_r:'© 2026 كرم حراز',
-  fm_err:'في بيانات ناقصة. كمّلها وابعت تاني.',
-  p1d:'بنتكلم عن البراند وجمهوره وهدفك من التصاميم، عشان أعرف بتبيع لمين.',
-  p2d:'ببعتلك ألوان وخطوط وأول تصميم. بنتفق على الشكل قبل ما أكمّل الباقي.',
-  p3d:'بصمّم باقي الباقة على الشكل اللي اتفقنا عليه، وببعتلك أول دفعة تراجعها.',
-  p4d:'بتستلم الملفات النهائية بالمقاسات والصيغ اللي محتاجها، جاهزة للنشر.',
-  feat_t:'ليه تشتغل معايا',
-  f1t:'خبرة وكالات',
-  f1d:'اشتغلت مع وكالات زي FP7 McCann وBRIXEL وFirst Media، فمتعوّد على البريفات والمواعيد.',
-  f2t:'عارف السوق الخليجي',
-  f2d:'جزء كبير من شغلي لبراندات في السعودية والكويت والإمارات، وبصمّم بالعربي والإنجليزي.',
-  f3t:'مواعيد وتعديلات متفق عليها',
-  f3d:'كل باقة مكتوب فيها عدد التصاميم والتعديلات قبل ما نبدأ، وباقة البداية بتتسلّم في أسبوع.',
-  f4t:'كلامك معايا أنا',
-  f4d:'بتكلمني على واتساب مباشرة، من أول رسالة لحد التسليم.',
-  fit1:'براند صغير عاوز يظهر بانتظام.',
-  fit2:'براند عاوز ينشر كل كام يوم بشكل واحد ثابت.',
-  fit3:'براند بينشر كل يوم ومحتاج مصمم كأنه من الفريق.',
-  f3_1:'30 تصميم، يعني تصميم كل يوم',
-  f3_3:'آرت دايركشن للحساب كله',
-  pay_all:'يتوفر جميع طرق الدفع',
-});
 Object.assign(STR.en, {
   nav_wa:'Let’s Talk',
   hero_label:'Available for New Projects',
@@ -1410,21 +1332,29 @@ Object.assign(STR.en, {
   pay_all:'All payment methods are available',
 });
 
-/* ══════════ الأسعار حسب بلد الزائر ══════════
-   الموقع بيعرف البلد من التوقيت اللي على جهاز الزائر (من غير ما يبعت أي بيانات لحد)،
-   والزائر يقدر يغيّر العملة بنفسه من القايمة.
-   prices = سعر الباقات ١ و٢ و٣ بالعملة دي. غيّر الأرقام براحتك (أرقام صحيحة).
-   سعر الجنيه محسوب على ٥٠ جنيه للدولار، ولو السعر اتغيّر عدّل أرقام EGP بس. */
-const CURRENCIES = {
-  USD:{en:'USD', ar:'دولار',      prices:[110, 160, 400]},
-  EGP:{en:'EGP', ar:'جنيه',       prices:[5500, 8000, 20000]},
-  SAR:{en:'SAR', ar:'ريال سعودي', prices:[410, 600, 1500]},
-  AED:{en:'AED', ar:'درهم',       prices:[400, 590, 1470]},
-  KWD:{en:'KWD', ar:'دينار كويتي',prices:[35, 50, 125]},
-  QAR:{en:'QAR', ar:'ريال قطري',  prices:[400, 580, 1460]},
-};
-/* التوقيت ← العملة. أي بلد مش هنا بيشوف بالدولار */
-const TZ_CUR = {'Africa/Cairo':'EGP','Asia/Riyadh':'SAR','Asia/Dubai':'AED','Asia/Kuwait':'KWD','Asia/Qatar':'QAR'};
+/* مفاتيح الإنجليزي الجديدة (الباقات وصفحة المشروع) */
+Object.assign(STR.en, {
+  nav_about:'About', wa_float:'Message me on WhatsApp',
+  f3t:'Everything Agreed Up Front',
+  f3d:'Each package sets the number of designs and revisions before we start, so you know what you will get from day one.',
+  sec_packs_d:'A fixed number of designs each month at a fixed price, with the same features in every package.',
+  pack1:'Starter', pack2:'Growth', pack3:'Partner',
+  cur:'SAR', per_m:'/ month', a_month:'a month',
+  pk_inc_t:'Every package includes',
+  pk_inc1:'Two sizes per design: post and story', pk_inc2:'Two revisions per design', pk_inc3:'One visual direction that matches your brand', pk_inc4:'High-quality files, ready to publish',
+  pk_single:'Need just one design? A single design is 50 SAR.',
+  order:'Order This Package', all_btn:'See All {n} Projects',
+  prj_be:'My Work on Behance', prj_type:'Type', prj_sector:'Sector', prj_year:'Year', prj_count:'Designs', prj_size:'Size',
+  prj_ask:'Want designs like these for your brand?', prj_ask_btn:'Tell Me About Your Project',
+  prj_wa:'Hi Karam, I saw the {p} project on your site and I would like similar designs for my brand.',
+  rv_t:'What Clients Say', rv_d:'Real words from brands I’ve worked with.',
+});
+
+
+/* ══════════ الأسعار ══════════
+   الأسعار بالريال السعودي بس، لكل الزوار.
+   PRICE_SAR = سعر باقة ١ و٢ و٣ في الشهر. غيّر الأرقام هنا وبس. */
+const PRICE_SAR = [300, 500, 1200];
 
 /* ══════════ آراء العملاء ══════════
    حط هنا كلام حقيقي من عملائك، والسكشن هيظهر في الرئيسية لوحده.
@@ -1447,11 +1377,13 @@ const SECTOR_OF = {porati:'food',tomor:'food',rafeeq:'health',skymed:'health',ca
   tirawi:'home',yallabaytak:'home',furniture:'home',baraa:'home',sabiq:'biz',accounting:'biz',fcacourses:'biz',
   adyar:'retail',verno:'retail',maalem:'retail',fcafitness:'sport',formula1:'sport'};
 const FEATS=[['zap','f1t','f1d'],['gem','f2t','f2d'],['target','f3t','f3d'],['hand','f4t','f4d']];
+/* كل الباقات نفس المزايا، والفرق في عدد التصاميم بس */
 const PACKS=[
-  {n:1,lvl:1,tier:'bronze',count:6,price:110,feats:['f1_1','f1_2','f1_3','f1_4'],fit:'fit1',flag:''},
-  {n:2,lvl:2,tier:'silver',count:12,price:160,feats:['f2_1','f2_2','f2_3','f2_4'],fit:'fit2',flag:'hot'},
-  {n:3,lvl:3,tier:'gold',count:30,price:400,feats:['f3_1','f3_2','f3_3','f3_4'],fit:'fit3',flag:'vip'},
+  {n:1,count:6, fit:'fit1',flag:''},
+  {n:2,count:12,fit:'fit2',flag:'hot'},
+  {n:3,count:30,fit:'fit3',flag:''},
 ];
+const PACK_INC=['pk_inc1','pk_inc2','pk_inc3','pk_inc4'];
 const PROC=[['p1t','p1d'],['p2t','p2d'],['p3t','p3d'],['p4t','p4d']];
 
 /* طرق الدفع — الدولي فوق، والمحلي تحته */
@@ -1499,7 +1431,7 @@ function payCard(r){
     action = url
       ? `<a class="pay-go" href="${url}" target="_blank" rel="noopener noreferrer">${t('pay_go')}`
         + ICONS.ext.replace('<svg','<svg aria-hidden="true"') + '</a>'
-      : `<a class="pay-go" href="${waLink('أهلًا كرم، عاوز أدفع — ابعتلي لينك الدفع لو سمحت')}" target="_blank" rel="noopener noreferrer">${t('pay_ask')}</a>`;
+      : `<a class="pay-go" href="${waLink('مرحبًا كرم، أودّ إتمام الدفع، فهل ترسل إليّ رابط الدفع من فضلك؟')}" target="_blank" rel="noopener noreferrer">${t('pay_ask')}</a>`;
   } else {
     action = `<button class="pay-go ghost" type="button" data-pay="${r.k}">${t('pay_show')}`
       + ICONS.eye.replace('<svg','<svg aria-hidden="true"') + '</button>';
@@ -1817,9 +1749,7 @@ function buildHome(){
     <div class="hv-card c3" aria-hidden="true">${thumb(h[2],1,true)}</div>
     <figure class="hv-photo"><${IMG} src="karam.jpg" width="1200" height="1200" fetchpriority="high" decoding="async" alt="${esc(t('logo'))}"></figure>
     <div class="hv-card c1" aria-hidden="true">${thumb(h[0],1,true)}</div>
-    <div class="hv-card c2" aria-hidden="true">${thumb(h[1],1,true)}</div>
-    <div class="hv-chip k1"><span class="ic" aria-hidden="true">K</span><span><b translate="no">${t('logo')}</b>${t('hv_role')}</span></div>
-    <div class="hv-chip k2"><span class="ic" aria-hidden="true">${CHECK_I}</span><span><b>${num(TOTAL_DESIGNS)} ${t('hv_designs')}</b>${fmt('hv_brands',{n:PROJECTS.length})}</span></div>`;
+    <div class="hv-card c2" aria-hidden="true">${thumb(h[1],1,true)}</div>`;
   HOME.hv = 2;
   $('#heroWa').href = WA;
 
@@ -1840,9 +1770,11 @@ function buildHome(){
 
   /* الخدمات */
   $('#srvGrid').innerHTML = SERVICES.map(([ic,k],i)=>`
-    <div class="srv-c rv d${i%4+1}">
-      <div class="srv-top"><span class="srv-ic" aria-hidden="true"><svg viewBox="0 0 24 24">${SRV_I[ic]}</svg></span><span class="srv-n">${num('0'+(i+1))}</span></div>
-      <div class="srv-b"><h3 class="srv-t">${t(k+'t')}</h3><p class="srv-d">${t(k+'d')}</p></div>
+    <div class="srv-r rv${i?' d'+(i%3):''}">
+      <span class="srv-n">${num('0'+(i+1))}</span>
+      <h3 class="srv-t"${/^[A-Za-z]/.test(_t(k+'t'))?' translate="no"':''}>${t(k+'t')}</h3>
+      <p class="srv-d">${t(k+'d')}</p>
+      <span class="srv-ic" aria-hidden="true"><svg viewBox="0 0 24 24">${SRV_I[ic]}</svg></span>
     </div>`).join('');
 
   /* المشاريع المختارة */
@@ -1850,22 +1782,16 @@ function buildHome(){
     const [ty,sec] = splitCat(p);
     return `<a class="bn rv${i%3?' d'+(i%3):''}" href="#/project/${p.id}" style="--pc:${p.color}">
       <div class="bn-card" style="--ar:${p.w}/${p.h}">${pic(p,1,'(max-width:860px) 92vw, (max-width:1100px) 46vw, 30vw')}${p.cnt>1?thumb(p,2):''}</div>
-      <div class="bn-meta"><div><div class="bn-name" translate="no">${p.n}</div><div class="bn-cat">${esc(sec||ty)} · ${fmt('pb_n',{n:p.cnt})}</div></div><span class="arr" aria-hidden="true">${ARROW}</span></div>
+      <div class="bn-meta"><div><div class="bn-name" translate="no">${p.n}</div><div class="bn-cat">${esc(sec||ty)} · ${designsLabel(p.cnt)}</div></div><span class="arr" aria-hidden="true">${ARROW}</span></div>
     </a>`;
   }).join('');
   $('#selAll').textContent = fmt('all_btn',{n:PROJECTS.length});
 
   /* الباقات باختصار */
-  $('#hpGrid').innerHTML = PACKS.map((p,i)=>`
-    <div class="pack mini tier-${p.tier} ${p.tier==='gold'?'gold':''} rv d${i+1}">
-      ${p.flag?`<span class="pack-flag ${p.tier==='gold'?'goldf':''}">${t(p.flag)}</span>`:''}
-      <div class="pack-name">${t('pack'+p.n)}</div>
-      <div class="pack-count">${num(p.count)}<small>${t('posts_m')}</small></div>
-      <div class="pack-price" data-pk="${p.n}">${priceInner(p.n)}</div>
-      <a class="pack-order" href="#/packs" data-hpack="${p.n}">${t('hp_more')} ${ARROW}</a>
-    </div>`).join('');
+  $('#hpGrid').innerHTML = PACKS.map((p,i)=>packCard(p,i,true)).join('');
   $$('[data-hpack]').forEach(b=>b.addEventListener('click',()=>{ const s = $('#rqPack'); if(s) s.value = b.dataset.hpack; }));
   $('#hpAll').textContent = t('hp_btn');
+  $('#hpInc').innerHTML = packIncHtml();
 
   $('#heroWork').onclick = e=>{ e.preventDefault(); goTo($('#selected')); };
   moLabel();
@@ -1895,29 +1821,25 @@ function moLabel(){
 $('#moBtn').addEventListener('click',()=>{ HOME.paused = !HOME.paused; document.body.classList.toggle('still', HOME.paused); moLabel(); });
 
 
-/* ---------- العملة ---------- */
-let CUR = 'USD';
-try{ const c = localStorage.getItem('kh_cur'); if(CURRENCIES[c]) CUR = c; else throw 0; }
-catch(_){ try{ CUR = TZ_CUR[Intl.DateTimeFormat().resolvedOptions().timeZone] || 'USD'; }catch(__){ CUR = 'USD'; } }
+/* ---------- الأسعار ---------- */
 const priceNum = n => new Intl.NumberFormat(LANG==='ar'?'ar-EG':'en-US').format(n);
-const curName = c => CURRENCIES[c][LANG==='ar'?'ar':'en'];
 function priceInner(pk){
-  const c = CURRENCIES[CUR], v = c.prices[pk-1];
-  const usd = CUR!=='USD' ? `<small class="pack-usd">≈ ${priceNum(CURRENCIES.USD.prices[pk-1])} ${curName('USD')}</small>` : '';
-  return `<b>${priceNum(v)}</b> <span>${curName(CUR)} ${t('per_m')}</span>${usd}`;
+  return `<b>${priceNum(PRICE_SAR[pk-1])}</b> <span>${t('cur')} ${t('per_m')}</span>`;
 }
-const priceText = pk => `${priceNum(CURRENCIES[CUR].prices[pk-1])} ${curName(CUR)} ${t('per_m')}`;
-function curPicker(){
-  return `<label class="cur-pick"><span>${t('cur_l')}</span><select>${Object.keys(CURRENCIES).map(c=>
-    `<option value="${c}"${c===CUR?' selected':''}>${curName(c)}</option>`).join('')}</select></label>`;
+const priceText = pk => `${priceNum(PRICE_SAR[pk-1])} ${t('cur')} ${t('per_m')}`;
+function renderCur(){ $$('[data-pk]').forEach(el=>{ el.innerHTML = priceInner(+el.dataset.pk); }); }
+
+/* عدد التصاميم بالعربي الصحيح: ٦ تصاميم، ١٢ تصميمًا، ١٠٠ تصميم */
+function designsWord(n){
+  if(LANG!=='ar') return n===1 ? 'design' : 'designs';
+  const r = n % 100;
+  if(n===1) return 'تصميم واحد';
+  if(n===2) return 'تصميمان';
+  if(r>=3 && r<=10) return 'تصاميم';
+  if(r>=11) return 'تصميمًا';
+  return 'تصميم';
 }
-function renderCur(){
-  $$('.cur-slot').forEach(el=>{ el.innerHTML = curPicker(); $('select',el).addEventListener('change',e=>{
-    CUR = e.target.value; try{ localStorage.setItem('kh_cur',CUR); }catch(_){}
-    renderCur();
-  }); });
-  $$('[data-pk]').forEach(el=>{ el.innerHTML = priceInner(+el.dataset.pk); });
-}
+const designsLabel = n => (n<=2 && LANG==='ar') ? designsWord(n) : num(n)+' '+(LANG==='ar'?designsWord(n):(n===1?'Design':'Designs'));
 
 /* ---------- فلتر صفحة الأعمال ---------- */
 let SECTOR = 'all';
@@ -1950,6 +1872,23 @@ function renderReviews(){
     </figure>`).join('');
 }
 
+/* ---------- كارت الباقة ---------- */
+function packCard(p,i,mini){
+  const btn = mini
+    ? `<a class="pack-order" href="#/packs" data-hpack="${p.n}">${t('hp_more')} ${ARROW}</a>`
+    : `<a class="pack-order" href="#/packs" data-pack="${p.n}">${t('order')} ${ARROW}</a>`;
+  return `<div class="pack${p.flag?' hot':''}${mini?' mini':''} rv d${i+1}">
+      <div class="pack-top"><span class="pack-name">${t('pack'+p.n)}</span>${p.flag?`<span class="pack-flag">${t(p.flag)}</span>`:''}</div>
+      <div class="pack-count">${num(p.count)}<small>${designsWord(p.count)} ${t('a_month')}</small></div>
+      <div class="pack-price" data-pk="${p.n}">${priceInner(p.n)}</div>
+      ${mini?'':`<p class="pack-fit"><b>${t('fit_l')}</b> ${t(p.fit)}</p>`}
+      ${btn}
+    </div>`;
+}
+function packIncHtml(){
+  return `<span class="pk-inc-t">${t('pk_inc_t')}</span><ul>${PACK_INC.map(k=>`<li>${t(k)}</li>`).join('')}</ul>`;
+}
+
 /* ---------- المحتوى ---------- */
 function workCard(p){
   const [ty,sec] = splitCat(p);
@@ -1972,16 +1911,8 @@ function buildDynamic(){
   $('#featCards').innerHTML = FEATS.map((f,i)=>`<div class="val rv d${i%2+1}"><div class="val-t">${t(f[1])}</div><p class="val-d">${t(f[2])}</p></div>`).join('');
 
   /* الباقات */
-  $('#packGrid').innerHTML = PACKS.map((p,i)=>`
-    <div class="pack tier-${p.tier} ${p.tier==='gold'?'gold':''} rv d${i+1}">
-      ${p.flag?`<span class="pack-flag ${p.tier==='gold'?'goldf':''}">${t(p.flag)}</span>`:''}
-      <div class="pack-name">${t('pack'+p.n)}</div>
-      <div class="pack-count">${num(p.count)}<small>${t('posts_m')}</small></div>
-      <div class="pack-price" data-pk="${p.n}">${priceInner(p.n)}</div>
-      <ul class="pack-feats">${p.feats.map(f=>`<li>${t(f)}</li>`).join('')}</ul>
-      <div class="pack-fit"><b>${t('fit_l')}</b> ${t(p.fit)}</div>
-      <a class="pack-order" href="#/packs" data-pack="${p.n}">${t('order')} ${ARROW}</a>
-    </div>`).join('');
+  $('#packGrid').innerHTML = PACKS.map((p,i)=>packCard(p,i,false)).join('');
+  $('#packInc').innerHTML = packIncHtml();
   $$('#packGrid .pack-order').forEach(b=>b.addEventListener('click',e=>{
     e.preventDefault();
     const sel = $('#rqPack'); if(sel) sel.value = b.dataset.pack;
@@ -2037,7 +1968,12 @@ function renderProject(id){
   $('#prjNum').textContent = fmt('prj_of',{i:i+1,n:PROJECTS.length});
   $('#prjTitle').textContent = p.n;
   const [ty,sec] = splitCat(p);
-  $('#prjCat').innerHTML = `<span class="chip c">${esc(ty)}</span>${sec?`<span class="chip">${esc(sec)}</span>`:''}<span class="chip">${num(p.yr)}</span><span class="chip">${fmt('pb_n',{n:p.cnt})}</span>`;
+  $('#prjCat').innerHTML = [[t('prj_type'),ty],[t('prj_sector'),sec],[t('prj_year'),num(p.yr)],[t('prj_count'),num(p.cnt)],[t('prj_size'),`<span dir="ltr">${num(p.w)}×${num(p.h)}</span>`]]
+    .filter(f=>f[1]).map(f=>`<div class="pf"><dt>${f[0]}</dt><dd>${f[1]===sec||f[1]===ty?esc(f[1]):f[1]}</dd></div>`).join('');
+  $('#prjAskT').textContent = t('prj_ask');
+  const ask = $('#prjAskBtn');
+  ask.href = waLink(_t('prj_wa').replace('{p}', p.n));
+  ask.innerHTML = svgHide(ICONS.whatsapp)+`<span>${t('prj_ask_btn')}</span>`;
   $('#prjDesc').textContent = clean(ar?p.dAr:p.dEn);
   const be = $('#beBtn');
   be.href = BE; be.innerHTML = svgHide(ICONS.behance)+' '+t('prj_be');
@@ -2129,19 +2065,7 @@ function bindReveal(){
 }
 
 /* ---------- العدادات ---------- */
-function bindCounters(){
-  const io2 = new IntersectionObserver(es=>es.forEach(e=>{
-    if(!e.isIntersecting) return;
-    io2.unobserve(e.target);
-    const to = +e.target.dataset.to, dur = RM ? 1 : 1700, t0 = performance.now() + 500;
-    (function tick(now){
-      const k = clamp((now-t0)/dur), ease = 1-Math.pow(1-k,4);
-      e.target.textContent = num(Math.round(to*ease));
-      if(k<1) requestAnimationFrame(tick);
-    })(performance.now());
-  }),{threshold:.5});
-  $$('.cnt').forEach(el=>io2.observe(el));
-}
+function bindCounters(){ /* الأرقام بتظهر ثابتة من غير عدّاد */ }
 
 /* ---------- المقاسات ---------- */
 function layout(){ if(lenis) lenis.resize(); }
@@ -2205,7 +2129,7 @@ function applyLang(){
     : 'Karam Haraz | Social Media & Advertising Designer';
   const md = $('meta[name="description"]');
   if(md) md.content = LANG==='ar'
-    ? 'كرم حراز، مصمم جرافيك للسوشيال ميديا والإعلانات من مصر. أكتر من خمس سنين بصمّم بوستات وحملات لبراندات في السعودية والخليج ومصر وأوروبا.'
+    ? 'كرم حراز، مصمم جرافيك للسوشيال ميديا والإعلانات من مصر. منذ أكثر من خمس سنوات يصمّم منشورات وحملات لبراندات في السعودية والخليج ومصر وأوروبا.'
     : 'Karam Haraz, a graphic designer for social media and advertising, based in Egypt. More than five years of posts and campaigns for brands in Saudi Arabia, the Gulf, Egypt and Europe.';
   renderChrome();
   buildDynamic();
